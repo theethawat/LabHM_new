@@ -11,6 +11,7 @@ import Gallery from "./gallery";
 import YearFilter from "./year-filter";
 import PublicationCard from "./publication-card";
 import AchievementTagList from "./achievement-tag-list";
+import FeatureBanner from "./feature-banner";
 
 export {
   MemberCard,
@@ -26,4 +27,5 @@ export {
   YearFilter,
   PublicationCard,
   AchievementTagList,
+  FeatureBanner,
 };

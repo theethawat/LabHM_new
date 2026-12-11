@@ -5,7 +5,7 @@ import Link from "next/link";
 import _ from "lodash";
 
 import { Button } from "@/components/ui/button";
-import { NewsItem, ResearchItem } from "@/components/features";
+import { NewsItem, ResearchItem, FeatureBanner } from "@/components/features";
 import { useLanguage } from "@/contexts/language-context";
 import { homeTranslations } from "@/translations/home";
 import { getImagePath } from "@/lib/utils";
@@ -45,6 +45,8 @@ export default function Home({
         </div>
       </section>
 
+      {/** Banner */}
+      <FeatureBanner />
       {/* ニュースセクション */}
       <section className="py-16 bg-white">
         <div className="container">
