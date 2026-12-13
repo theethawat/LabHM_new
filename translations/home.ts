@@ -34,6 +34,7 @@ export const homeTranslations = {
       fetalMonitoring: "情報技術とAIを用いた負担軽減型胎児モニタリング",
       waterQuality: "水の三要素を解析した3なぎざの水質管理システム",
     },
+    highlight: "ハイライト",
   },
   en: {
     heroTitle: "NEW VALUE UNLOCKED\nBY THE DIGITAL EYE",
@@ -66,10 +67,13 @@ export const homeTranslations = {
     },
     researchProjects: {
       cowFeeding: "Cattle Feeding Behavior and Time Management",
-      elderlyMonitoring: "Privacy-Preserving Elderly Monitoring and Health Support System",
+      elderlyMonitoring:
+        "Privacy-Preserving Elderly Monitoring and Health Support System",
       fetalMonitoring:
         "Reduced-Burden Fetal Monitoring Using Information Technology and AI with Umbilical Blood Gas Parameters",
-      waterQuality: "Water Quality Management System Analyzing Three Elements of Water",
+      waterQuality:
+        "Water Quality Management System Analyzing Three Elements of Water",
     },
+    highlight: "Highlight",
   },
-}
+};

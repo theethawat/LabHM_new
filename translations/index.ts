@@ -11,3 +11,4 @@ export * from "./news-data";
 export * from "./research";
 export * from "./unified-members-data";
 export * from "./achievements-data";
+export * from "./highlight";
