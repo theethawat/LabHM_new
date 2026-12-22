@@ -46,7 +46,7 @@ export default function Home({
       </section>
 
       {/** Banner */}
-      <FeatureBanner />
+      {/* <FeatureBanner /> */}
       {/* ニュースセクション */}
       <section className="py-16 bg-white">
         <div className="container">

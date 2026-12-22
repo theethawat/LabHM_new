@@ -11,7 +11,7 @@ export interface Publication {
   title: string;
   authors: string;
   research?: string;
-  member?: string;
+  member?: string[];
   link?: string;
   citation?: string;
 }

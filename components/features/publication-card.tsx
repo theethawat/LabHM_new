@@ -31,8 +31,6 @@ export default function PublicationCard({
     switch (category) {
       case PublicationType.intConference:
         return "bg-blue-600";
-      case PublicationType.domConference:
-        return "bg-green-600";
       case PublicationType.journal:
         return "bg-red-600";
       default:
